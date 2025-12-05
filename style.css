@@ -1,0 +1,26 @@
+body {
+    background: #0b0f2a;
+    color: white;
+    text-align: center;
+    font-family: Arial;
+    padding: 20px;
+}
+
+#menu {
+    background: #111;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 15px #0099ff;
+}
+
+label {
+    display: block;
+    margin: 10px 0 5px;
+}
+
+canvas {
+    display: none;
+    background: #000;
+    border: 3px solid #00c8ff;
+}

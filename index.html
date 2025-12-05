@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Snake Personalizável</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>🐍 Personalize sua Cobra</h1>
+
+    <div id="menu">
+        <label>Cor da Cobra:</label>
+        <input type="color" id="snakeColor" value="#ff00cc">
+
+        <label>Formato:</label>
+        <select id="snakeShape">
+            <option value="square">Quadrado</option>
+            <option value="round">Redondinho</option>
+            <option value="pixel">Pixelado</option>
+        </select>
+
+        <label>Brilho:</label>
+        <input type="range" id="snakeGlow" min="0" max="20" value="8">
+
+        <button id="startGame">Começar Jogo</button>
+    </div>
+
+    <canvas id="game"></canvas>
+
+    <script src="script.js"></script>
+</body>
+</html>
